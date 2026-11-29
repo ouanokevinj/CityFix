@@ -9,6 +9,7 @@ public class Console{
         System.out.println("2. View All Cases");
         System.out.println("3. Search A Case");
         System.out.println("4. Update Status");
+        System.out.println("5. Exit");
     }
 
     public void start(){
@@ -23,7 +24,10 @@ public class Console{
                 case 2 -> System.out.println("View All Cases");
                 case 3 -> System.out.println("Search A Case");
                 case 4 -> System.out.println("Update Status");
-                case 5 -> System.out.println("GoodBye");
+                case 5 ->  {
+                    System.out.println("GoodBye");
+                    running = false;
+                }
             }
         }
     }
